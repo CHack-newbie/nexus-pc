@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS PC</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+    <nav>
+        <div class="logo">NEXUS<span>PC</span></div>
+
+        <button class="hamburger" id="hamburger"
+                aria-label="Otwórz menu"
+                aria-expanded="false"
+                aria-controls="menu">
+            <i data-lucide="menu"></i>
+        </button>
+
+        <div class="menu" id="menu">
+            <a href="#start">Start</a>
+            <a href="#uslugi">Usługi</a>
+            <a href="#kalkulator">Kalkulator</a>
+            <a href="#kontakt">Kontakt</a>
+        </div>
+    </nav>
+<section class="hero" id="start">
+    <div class="hero-tekst">
+        <h1>Twój komputer.<br>
+            <span>Nasza specjalność.</span>
+        </h1>
+
+        <p>Naprawy, modernizacje i składanie komputerów.</p>
+
+        <a class="przycisk" href="#kalkulator">
+            Wyceń naprawę
+        </a>
+
+    </div>
+
+    <img src="pc.jpg" alt="Komputer gamingowy">
+</section>
+
+<section class="uslugi" id="uslugi">
+    <h2>Nasze usługi</h2>
+
+    <div class="oferta">
+
+        <div class="karta">
+            <i data-lucide="wrench"></i>
+            <h3>Naprawa komputerów</h3>
+            <p>Diagnostyka usterek i rozwiązywanie problemów.</p>
+        </div>
+
+        <div class="karta">
+            <i data-lucide="cpu"></i>
+            <h3>Modernizacja PC</h3>
+            <p>Dobór podzespołów i poprawa wydajności.</p>
+        </div>
+
+        <div class="karta">
+            <i data-lucide="settings"></i>
+            <h3>Składanie komputerów</h3>
+            <p>Komputery dostosowane do Twoich potrzeb.</p>
+        </div>
+
+        <div class="karta">
+            <i data-lucide="zap"></i>
+            <h3>Optymalizacja systemu</h3>
+            <p>Poprawa szybkości i wydajności systemu.</p>
+        </div>
+
+        <div class="karta">
+            <i data-lucide="brush"></i>
+            <h3>Czyszczenie komputerów</h3>
+            <p>Usuwanie kurzu i poprawa chłodzenia.</p>
+        </div>
+
+        <div class="karta">
+            <i data-lucide="monitor"></i>
+            <h3>Instalacja Windows</h3>
+            <p>Instalacja systemu i sterowników.</p>
+        </div>
+        <div class="karta">
+            <i data-lucide="thermometer"></i>
+            <h3>Wymiana pasty termicznej</h3>
+            <p>Poprawa chłodzenia procesora i obniżenie temperatur.</p>
+        </div>
+
+    </div>
+</section>
+<section class="kalkulator" id="kalkulator">
+    <h2>Wyceń swoją naprawę</h2>
+
+    <div class="opcje">
+        <label>
+            <input type="checkbox" value="50">
+            <i data-lucide="wrench"></i>
+            Diagnostyka komputera – 50 zł
+        </label>
+
+        <label>
+            <input type="checkbox" value="80">
+            <i data-lucide="brush"></i>
+            Czyszczenie komputera – 80 zł
+        </label>
+
+        <label>
+            <input type="checkbox" value="60">
+            <i data-lucide="thermometer"></i>
+            Wymiana pasty termicznej – 60 zł
+        </label>
+
+        <label>
+            <input type="checkbox" value="70">
+            <i data-lucide="zap"></i>
+            Optymalizacja systemu – 70 zł
+        </label>
+
+        <label>
+            <input type="checkbox" value="100">
+            <i data-lucide="monitor"></i>
+            Instalacja Windows – 100 zł
+        </label>
+
+        <label>
+            <input type="checkbox" value="150">
+            <i data-lucide="settings"></i>
+            Składanie komputera – 150 zł
+        </label>
+        <label>
+            <input type="checkbox" value="120">
+            <i data-lucide="cpu"></i>
+            Modernizacja PC – 120 zł
+        </label>
+    </div>
+
+
+    <h3>Łączna cena: <span id="suma">0</span> zł</h3>
+<p>Wybrane usługi: <span id="licznik">0</span></p>
+
+<button class="reset" onclick="wyczysc()">
+    Wyczyść wybór
+</button>
+<button class="reset" onclick="zamow()">
+    Zamów usługę
+</button>
+</section>
+<section class="kontakt" id="kontakt">
+    <h2>Kontakt</h2>
+
+    <form id="formularz">
+        <input type="text" placeholder="Twoje imię" required>
+
+        <input type="email" placeholder="Twój e-mail" required>
+
+        <input type="tel" placeholder="Numer telefonu">
+
+        <textarea id="wiadomosc"
+            placeholder="Opisz swój problem"
+            required></textarea>
+
+        <button type="submit" class="reset">
+            Wyślij zapytanie
+        </button>
+
+        <p id="status" role="status"></p>
+    </form>
+</section>
+<footer class="stopka">
+    <h2>NEXUS<span>PC</span></h2>
+
+    <p>Naprawy, modernizacje i składanie komputerów.</p>
+
+    <div class="stopka-menu">
+        <a href="#start">Start</a>
+        <a href="#uslugi">Usługi</a>
+        <a href="#kalkulator">Kalkulator</a>
+        <a href="#kontakt">Kontakt</a>
+    </div>
+
+    <p>© 2026 NEXUS PC — Projekt demonstracyjny</p>
+
+    <a class="powrot" href="#start">Wróć na górę ↑</a>
+</footer>
+<script src="https://unpkg.com/lucide@0.456.0/dist/umd/lucide.js"></script>
+<script src="script.js"></script>
